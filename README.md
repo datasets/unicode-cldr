@@ -15,9 +15,9 @@ Which languages are spoken in each country, and by how many people? This dataset
 
 ## Caveats
 
-- **Speakers are rough estimates, not a census.** CLDR aims at "the literate, functional population for each language in each territory", including people who use it as a second or third language. Its figures come from censuses, Ethnologue and other sources of different years, and Unicode notes they are "not all ... up-to-date or completely comparable".
+- **Speakers are rough estimates, not a census.** The share is of people who can use the language in conversation; literacy and writing shares, where given, are separate columns. CLDR's overall goal is "the literate, functional population for each language in each territory", including people who use it as a second or third language. Its figures come from censuses, Ethnologue and other sources of different years, and Unicode notes they are "not all ... up-to-date or completely comparable".
 - **Shares overlap.** People who speak several languages count once for each, so a territory's shares can add up to more than 100%, and world totals add up to more than the world's population. Small languages may be missing.
-- **Script variants are listed separately.** Chinese (`zh`) is Simplified-script use; another 40 million are under Chinese (Traditional), `zh-Hant`. Punjabi in Pakistan is `pa-Arab`. Add them up if you want one figure per language.
+- **Some languages are split by script.** CLDR lists Chinese (`zh`) and Chinese (Traditional) (`zh-Hant`, another 40 million, mainly Taiwan, Hong Kong and Macao) as separate entries, and Punjabi in Pakistan as `pa-Arab`. They overlap (in Macao the two Chinese entries add up to 103%), so adding them does not count distinct people.
 - **Likely subtags are a default, not a fact about people.** `und-IN` (unknown language, India) gives Hindi because that is the best guess for software, not because everyone in India speaks it.
 
 ## Source and licence
