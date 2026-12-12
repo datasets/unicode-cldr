@@ -1,0 +1,799 @@
+language,language_name,speakers_estimate,speakers_millions,territories,territories_official
+en,English,1733041003,1733,153,91
+zh,Chinese,1285540177,1285.5,7,2
+hi,Hindi,580318484,580.3,6,1
+es,Spanish,512398771,512.4,39,23
+ar,Arabic,378792524,378.8,38,26
+fr,French,332956351,333,64,44
+ur,Urdu,313093258,313.1,5,1
+bn,Bangla,279972074,280,6,1
+pt,Portuguese,249463920,249.5,16,10
+ru,Russian,208192519,208.2,24,5
+sw,Swahili,194102079,194.1,9,3
+id,Indonesian,180640152,180.6,3,1
+pa-Arab,Punjabi (Arabic),176654800,176.7,1,0
+de,German,142985684,143,28,6
+ja,Japanese,117644926,117.6,4,1
+te,Telugu,101457360,101.5,1,0
+lah,Western Panjabi,100980828,101,2,0
+mr,Marathi,98639100,98.6,1,0
+jv,Javanese,96236285,96.2,3,0
+vi,Vietnamese,92370781,92.4,4,1
+ta,Tamil,90776935,90.8,8,2
+fa,Persian,89208446,89.2,9,2
+wuu,Wu Chinese,84962400,85,1,0
+tr,Turkish,82419545,82.4,12,2
+yue,Cantonese,81658818,81.7,5,1
+ko,Korean,79278717,79.3,7,2
+yue-Hans,Cantonese (Simplified),73634080,73.6,1,0
+fil,Filipino,73355058,73.4,5,1
+arz,Egyptian Arabic,71198080,71.2,1,0
+it,Italian,70475319,70.5,15,4
+gu,Gujarati,65626183,65.6,4,0
+ps,Pashto,58062881,58.1,4,1
+th,Thai,55978999,56,2,1
+kn,Kannada,52137810,52.1,1,0
+pcm,Nigerian Pidgin,49716870,49.7,1,0
+ml,Malayalam,45936454,45.9,7,0
+or,Odia,45092160,45.1,1,0
+apc,Levantine Arabic,43682528,43.7,6,0
+pa,Punjabi,42962849,43,5,0
+ha,Hausa,41875124,41.9,3,0
+sd,Sindhi,41518338,41.5,2,0
+pl,Polish,41500500,41.5,9,1
+hsn,Xiang Chinese,41065160,41.1,1,0
+am,Amharic,39176975,39.2,2,1
+zh-Hant,Traditional Chinese,39078481,39.1,15,3
+arq,Algerian Arabic,39028675,39,1,0
+om,Oromo,38264431,38.3,3,0
+my,Burmese,37171608,37.2,2,1
+ms,Malay,37099582,37.1,4,3
+bho,Bhojpuri,34639016,34.6,3,0
+su,Sundanese,33787440,33.8,1,0
+nl,Dutch,32854897,32.9,10,7
+hak,Hakka Chinese,32828144,32.8,2,0
+ary,Moroccan Arabic,32527212,32.5,1,0
+uz,Uzbek,31800899,31.8,4,1
+yo,Yoruba,31761816,31.8,2,1
+apd,Sudanese Arabic,30785053,30.8,1,0
+ig,Igbo,30777110,30.8,1,0
+skr,Saraiki,30283680,30.3,1,0
+ceb,Cebuano,28386480,28.4,1,0
+awa,Awadhi,27458163,27.5,2,0
+nan,Min Nan Chinese,27254411,27.3,2,0
+mg,Malagasy,26507430,26.5,1,1
+uk,Ukrainian,24728362,24.7,7,1
+gan,Gan Chinese,24072680,24.1,1,0
+bar,Bavarian,22819828,22.8,2,0
+az-Arab,Azerbaijani (Arabic),22517134,22.5,3,0
+ne,Nepali,21735357,21.7,3,1
+mai,Maithili,20333024,20.3,2,0
+ro,Romanian,20043506,20,8,2
+ny,Nyanja,18855692,18.9,4,1
+so,Somali,18630626,18.6,6,1
+as,Assamese,18318690,18.3,1,0
+mad,Madurese,17762520,17.8,2,0
+rkt,Rangpuri,17024564,17,2,0
+bgc,Haryanvi,16909560,16.9,1,0
+mag,Magahi,16909560,16.9,1,0
+mwr,Marwari,16909560,16.9,1,0
+tts,Northeastern Thai,16781040,16.8,1,0
+fuv,Nigerian Fulfulde,15862049,15.9,1,0
+hne,Chhattisgarhi,15500430,15.5,1,0
+km,Khmer,15186693,15.2,1,1
+zu,Zulu,14969091,15,5,0
+si,Sinhala,14948168,14.9,1,1
+dcc,Deccan,13950387,14,1,0
+sn,Shona,13891824,13.9,1,1
+ak,Akan,13489749,13.5,1,0
+nan-Hant,Min Nan Chinese (Traditional),13473165,13.5,2,1
+sv,Swedish,13338376,13.3,4,3
+kk,Kazakh,13248631,13.2,3,1
+cs,Czech,13236058,13.2,2,1
+wo,Wolof,13203204,13.2,2,1
+hu,Hungarian,12313193,12.3,9,1
+el,Greek,12249403,12.2,10,2
+nds,Low German,12049256,12,2,0
+rw,Kinyarwanda,11963415,12,3,1
+qu,Quechua,11942570,11.9,3,3
+ilo,Iloko,11354592,11.4,1,0
+lua,Luba-Lulua,11078688,11.1,1,0
+ti,Tigrinya,10929719,10.9,3,1
+xh,Xhosa,10901721,10.9,2,0
+aeb,Tunisian Arabic,10843920,10.8,1,0
+umb,Umbundu,10788609,10.8,1,0
+tg,Tajik,10619414,10.6,2,1
+bm,Bambara,10115676,10.1,1,0
+az,Azerbaijani,10101162,10.1,3,1
+af,Afrikaans,9966165,10,3,0
+hil,Hiligaynon,9935268,9.9,1,0
+ki,Kikuyu,9901888,9.9,1,0
+ht,Haitian Creole,9520659,9.5,1,1
+he,Hebrew,9402620,9.4,1,1
+kmb,Kimbundu,9300525,9.3,1,0
+mey,Hassaniyya,9244449,9.2,4,0
+mos,Mossi,9216880,9.2,1,0
+ff,Fula,8955865,9,12,0
+bal,Baluchi,8751141,8.8,4,0
+kri,Krio,8664998,8.7,1,0
+rn,Rundi,8561763,8.6,1,1
+ii,Sichuan Yi,8496240,8.5,1,0
+min,Minangkabau,8446860,8.4,1,0
+gsw,Swiss German,8439155,8.4,4,2
+syl,Sylheti,8434850,8.4,1,0
+zgh,Standard Moroccan Tamazight,8225272,8.2,1,0
+ca,Catalan,8218782,8.2,4,1
+bjj,Kanauji,7891128,7.9,1,0
+ug,Uyghur,7791229,7.8,2,0
+sat,Santali,7750215,7.8,1,0
+sr-Latn,Serbian (Latin),7709590,7.7,6,4
+bg,Bulgarian,7684021,7.7,6,1
+dyu,Dyula,7373504,7.4,1,0
+da,Danish,7247744,7.2,4,1
+ku,Kurdish,7214784,7.2,5,0
+sr,Serbian,7189544,7.2,6,3
+tk,Turkmen,7177805,7.2,3,1
+tpi,Tok Pisin,7132802,7.1,1,1
+bem,Bemba,7071694,7.1,1,0
+st,Southern Sotho,6957964,7,2,1
+sk,Slovak,6809720,6.8,4,1
+sq,Albanian,6798944,6.8,7,2
+hr,Croatian,6790798,6.8,9,2
+nod,Northern Thai,6712416,6.7,1,0
+cop,Coptic,6674820,6.7,1,0
+tn,Tswana,6529139,6.5,4,1
+wtm,Mewati,6481998,6.5,1,0
+luy,Luyia,6407104,6.4,1,0
+lg,Ganda,6406790,6.4,1,0
+ks,Kashmiri,5951564,6,2,0
+bew,Betawi,5912802,5.9,1,0
+suk,Sukuma,5869203,5.9,1,0
+fi,Finnish,5786579,5.8,4,1
+luo,Luo,5708147,5.7,1,0
+nso,Northern Sotho,5681604,5.7,1,0
+ckb,Central Kurdish,5606845,5.6,2,0
+sou,Southern Thai,5593680,5.6,1,0
+nb,Norwegian Bokmål,5511222,5.5,2,2
+no,Norwegian,5509731,5.5,2,1
+lo,Lao,5487956,5.5,1,1
+uz-Cyrl,Uzbek (Cyrillic),5483754,5.5,2,1
+hy,Armenian,5443504,5.4,8,1
+ee,Ewe,5320859,5.3,2,0
+ts,Tsonga,5313551,5.3,3,0
+gn,Guarani,5268051,5.3,3,1
+knn,Konkani [individual language],5213781,5.2,1,0
+ban,Balinese,5068116,5.1,1,0
+vmf,Main-Franconian,5047146,5,1,0
+ku-Arab,Kurdish (Arabic),4794503,4.8,3,0
+bug,Buginese,4532298,4.5,2,0
+kok,Konkani,4509216,4.5,1,0
+dje,Zarma,4478276,4.5,1,0
+kam,Kamba,4426726,4.4,1,0
+kln,Kalenjin,4426726,4.4,1,0
+mzn,Mazanderani,4419345,4.4,1,0
+ka,Georgian,4409181,4.4,4,1
+za,Zhuang,4389724,4.4,1,0
+ndc,Ndau,4347923,4.3,2,0
+vmw,Makhuwa,4335630,4.3,1,0
+hno,Northern Hindko,4290188,4.3,1,0
+bjn,Banjar,4228269,4.2,2,0
+sid,Sidamo,4149250,4.1,1,0
+glk,Gilaki,4065797,4.1,1,0
+lir,Liberian English,4023565,4,1,0
+ln,Lingala,3986653,4,4,0
+sdh,Southern Kurdish,3977411,4,1,0
+man,Mandingo,3948592,3.9,2,0
+man-Nkoo,Mandingo (N’Ko),3948592,3.9,2,0
+swv,Shekhawati,3945564,3.9,1,0
+ace,Acehnese,3941868,3.9,1,0
+lmo,Lombard,3838282,3.8,2,0
+gbm,Garhwali,3804651,3.8,1,0
+lmn,Lambadi,3804651,3.8,1,0
+tiv,Tiv,3787952,3.8,1,0
+bs,Bosnian,3760683,3.8,1,1
+bs-Cyrl,Bosnian (Cyrillic),3760683,3.8,1,1
+shn,Shan,3748858,3.7,2,0
+mn-Mong,Mongolian (Mongolian),3681704,3.7,1,0
+fon,Fon,3674275,3.7,1,0
+kab,Kabyle,3667755,3.7,1,0
+tzm,Central Atlas Tamazight,3663985,3.7,1,1
+sus,Susu,3630320,3.6,2,0
+bik,Bikol,3548310,3.5,1,0
+mfa,Pattani Malay,3496050,3.5,1,0
+war,Waray,3434688,3.4,2,0
+ms-Arab,Malay (Arabic),3403837,3.4,3,1
+gon,Gondi,3381912,3.4,1,0
+tt,Tatar,3379704,3.4,1,0
+gl,Galician,3323918,3.3,2,0
+ha-Arab,Hausa (Arabic),3319234,3.3,3,0
+efi,Efik,3314458,3.3,1,0
+ibb,Ibibio,3314458,3.3,1,0
+bci,Baoulé,3297998,3.3,1,0
+shi,Tachelhit,3252721,3.3,1,0
+shi-Latn,Tachelhit (Latin),3252721,3.3,1,0
+nyn,Nyankole,3104829,3.1,1,0
+kfy,Kumaoni,3100086,3.1,1,0
+bo,Tibetan,3061778,3.1,3,0
+mn,Mongolian,3056609,3.1,2,1
+be,Belarusian,3054468,3.1,4,1
+brh,Brahui,3028368,3,1,0
+ay,Aymara,2984003,3,2,1
+ky,Kyrgyz,2962608,3,1,1
+guz,Gusii,2854074,2.9,1,0
+doi,Dogri,2818260,2.8,1,0
+sg,Sango,2768970,2.8,1,1
+sas,Sasak,2731151,2.7,1,0
+bej,Beja,2725234,2.7,1,0
+fbl,West Albay Bikol,2720371,2.7,1,0
+pam,Pampanga,2720371,2.7,1,0
+jam,Jamaican Creole English,2682525,2.7,1,0
+kru,Kurukh,2677347,2.7,1,0
+cgg,Chiga,2661282,2.7,1,0
+lu,Luba-Katanga,2654269,2.7,1,0
+xog,Soga,2611999,2.6,1,0
+hak-Hant,Hakka Chinese (Traditional),2595483,2.6,1,1
+bbc,Batak Toba,2590370,2.6,1,0
+men,Mende,2555117,2.6,2,0
+sck,Sadri,2536434,2.5,1,0
+wbq,Waddar,2536434,2.5,1,0
+lt,Lithuanian,2405298,2.4,3,1
+tem,Timne,2371473,2.4,1,0
+tum,Tumbuka,2368894,2.4,2,0
+haz,Hazaragi,2367174,2.4,1,0
+teo,Teso,2353060,2.4,2,0
+ss,Swati,2345503,2.3,3,1
+mer,Meru,2329856,2.3,1,0
+aa,Afar,2305972,2.3,3,0
+toi,Tonga [Zambia],2287901,2.3,1,0
+ngl,Lomwe,2267868,2.3,1,0
+xnr,Kangri,2254608,2.3,1,0
+nym,Nyamwezi,2226249,2.2,1,0
+bgn,Western Balochi,2186208,2.2,3,0
+mww,Hmong Daw,2179939,2.2,6,0
+wal,Wolaytta,2133900,2.1,1,0
+khn,Khandesi,2113695,2.1,1,0
+tcy,Tulu,2113695,2.1,1,0
+wbr,Wagdi,2113695,2.1,1,0
+lrc,Northern Luri,2112834,2.1,2,0
+srr,Serer,2073225,2.1,1,0
+nd,North Ndebele,2058048,2.1,1,1
+oc,Occitan,2055966,2.1,2,0
+mak,Makasar,2055403,2.1,1,0
+rif,Riffian,2045261,2,2,0
+tmh,Tamashek,2042371,2,2,0
+brx,Bodo,1972782,2,1,0
+sd-Deva,Sindhi (Devanagari),1972782,2,1,0
+sl,Slovenian,1967012,2,4,1
+mas,Masai,1943874,1.9,2,0
+ljp,Lampung Api,1942778,1.9,1,0
+uz-Arab,Uzbek (Arabic),1885715,1.9,1,0
+laj,Lango [Uganda],1872754,1.9,1,0
+rhg,Rohingya,1872055,1.9,2,0
+fuq,Central-Eastern Niger Fulfulde,1843996,1.8,1,0
+rif-Tfng,Riffian (Tifinagh),1831992,1.8,1,0
+noe,Nimadi,1831869,1.8,1,0
+cv,Chuvash,1830673,1.8,1,0
+ach,Acoli,1823471,1.8,1,0
+kg,Kongo,1731045,1.7,1,0
+abr,Abron,1729455,1.7,1,0
+sco,Scots,1711478,1.7,1,0
+ffm,Maasina Fulfulde,1693276,1.7,1,0
+bhb,Bhili,1690956,1.7,1,0
+kde,Makonde,1686553,1.7,1,0
+bin,Bini,1680904,1.7,1,0
+rmt,Domari,1679351,1.7,1,0
+pag,Pangasinan,1655878,1.7,1,0
+kek,Qʼeqchiʼ,1633484,1.6,2,0
+dnj,Dan,1628815,1.6,2,0
+kpe,Kpelle,1618926,1.6,2,0
+mk,Macedonian,1612846,1.6,3,1
+cak,Kaqchikel,1606458,1.6,1,0
+quc,Kʼicheʼ,1569947,1.6,1,0
+mni,Manipuri,1568600,1.6,2,0
+ce,Chechen,1549031,1.5,1,0
+seh,Sena,1534146,1.5,1,0
+mgh,Makhuwa-Meetto,1500795,1.5,1,0
+ve,Venda,1499943,1.5,2,0
+aln,Gheg Albanian,1463047,1.5,1,0
+kaa,Kara-Kalpak,1457601,1.5,8,0
+kk-Arab,Kazakh (Arabic),1444926,1.4,4,0
+myx,Masaaba,1429207,1.4,1,0
+bum,Bulu,1424441,1.4,1,0
+mdh,Maguindanaon,1419324,1.4,1,0
+hi-Latn,Hindi (Latin),1409130,1.4,1,0
+raj,Rajasthani,1409130,1.4,1,0
+hoc,Ho,1395039,1.4,1,0
+vec,Venetian,1381574,1.4,5,0
+nn,Norwegian Nynorsk,1377433,1.4,1,1
+mtr,Mewari,1366856,1.4,1,0
+az-Cyrl,Azerbaijani (Cyrillic),1364176,1.4,2,1
+fvr,Fur,1362617,1.4,1,0
+unr,Mundari,1324582,1.3,1,0
+tsg,Tausug,1301047,1.3,1,0
+hrx,Hunsrik,1298307,1.3,1,0
+snk,Soninke,1297445,1.3,1,0
+bhi,Bhilali,1296400,1.3,1,0
+rej,Rejang,1295185,1.3,1,0
+sef,Cebaara Senoufo,1289217,1.3,1,0
+ga,Irish,1254050,1.3,2,1
+bqi,Bakhtiari,1237417,1.2,1,0
+gur,Frafra,1210619,1.2,1,0
+vls,West Flemish,1197760,1.2,1,0
+kxm,Northern Khmer,1188657,1.2,1,0
+mfe,Morisyen,1179450,1.2,1,0
+zza,Zaza,1177673,1.2,1,0
+hoj,Hadothi,1155487,1.2,1,0
+gor,Gorontalo,1154404,1.2,1,0
+bez,Bena,1146856,1.1,1,0
+ksb,Shambala,1146856,1.1,1,0
+loz,Lozi,1143951,1.1,1,0
+tig,Tigre,1141913,1.1,1,0
+rng,Ronga,1133934,1.1,1,0
+kha,Khasi,1127304,1.1,1,0
+ba,Bashkir,1126568,1.1,1,0
+kbd,Kabardian,1126511,1.1,2,0
+mxc,Manyika,1114776,1.1,1,0
+mwk,Kita Maninkakan,1099530,1.1,1,0
+lv,Latvian,1098763,1.1,1,1
+ars,Najdi Arabic,1096332,1.1,1,0
+luz,Southern Luri,1060643,1.1,1,0
+kfr,Kachhi,1056848,1.1,1,0
+tly,Talysh,1043720,1,1,0
+qug,Chimborazo Highland Quichua,1043670,1,1,0
+nij,Ngaju,1041779,1,1,0
+ada,Adangme,1037673,1,1,0
+sc,Sardinian,1036403,1,1,0
+hnd,Southern Hindko,1034692,1,1,0
+eu,Basque,1034495,1,2,0
+new,Newari,1027039,1,1,0
+jml,Jumli,995917,1,1,0
+mnw,Mon,981773,1,2,0
+kj,Kuanyama,981281,1,1,0
+kac,Kachin,977961,1,1,0
+li,Limburgish,977482,1,1,0
+gaa,Ga,968495,1,1,0
+nr,South Ndebele,967082,1,1,0
+ewo,Ewondo,959949,1,1,0
+ryu,Central Okinawan,948655,0.9,1,0
+mgy,Mbunga,944469,0.9,1,0
+ttj,Tooro,936377,0.9,1,0
+prd,Parsi-Dari,923394,0.9,2,0
+cy,Welsh,920984,0.9,2,0
+yi,Yiddish,916209,0.9,4,0
+fan,Fang,915873,0.9,1,0
+kck,Kalanga,908971,0.9,1,0
+kge,Komering,900998,0.9,1,0
+tet,Tetum,889077,0.9,1,1
+yua,Yucateco,875958,0.9,1,0
+ebu,Embu,873696,0.9,1,0
+grt,Garo,869988,0.9,2,0
+iba,Iban,864120,0.9,1,0
+et,Estonian,853780,0.9,2,1
+swg,Swabian,841191,0.8,1,0
+mam,Mam,839739,0.8,1,0
+tg-Arab,Tajik (Arabic),832801,0.8,1,0
+hnj,Hmong Njua,815128,0.8,10,0
+asa,Asu,809545,0.8,1,0
+yao,Yao,800424,0.8,1,0
+cps,Capiznon,780628,0.8,1,0
+dty,Dotyali,778060,0.8,1,0
+ccp,Chakma,765689,0.8,2,0
+fy,Western Frisian,764213,0.8,1,0
+bsq,Bassa,761215,0.8,1,0
+aoz,Uab Meto,760217,0.8,1,0
+pcd,Picard,752121,0.8,1,0
+ses,Koyraboro Senni,747680,0.7,1,0
+blt,Tai Dam,729737,0.7,1,0
+nus,Nuer,711407,0.7,1,0
+lol,Mongo,703958,0.7,1,0
+nqo,N’Ko,699310,0.7,1,0
+wa,Walloon,694701,0.7,1,0
+bfy,Bagheli,689439,0.7,2,0
+unx,Munda,676382,0.7,1,0
+av,Avaric,675941,0.7,1,0
+lki,Laki,671740,0.7,1,0
+pms,Piedmontese,670614,0.7,1,0
+gos,Gronings,639806,0.6,1,0
+lis,Lisu,637218,0.6,1,0
+nse,Nsenga,623973,0.6,1,0
+thl,Dangaura Tharu,622448,0.6,1,0
+ast,Asturian,614645,0.6,1,0
+pis,Pijin,595975,0.6,1,0
+nap,Neapolitan,591360,0.6,1,0
+ng,Ndonga,588769,0.6,1,0
+lag,Langi,586920,0.6,1,0
+leb,Lala-Bisa,582375,0.6,1,0
+br,Breton,567509,0.6,1,0
+rcf,Réunion Creole French,559185,0.6,1,0
+kea,Kabuverdianu,556023,0.6,1,0
+ady,Adyghe,553871,0.6,3,0
+kro,Kru,543725,0.5,1,0
+bft,Balti,541621,0.5,2,0
+xmf,Mingrelian,539106,0.5,1,0
+grb,Grebo,538288,0.5,1,0
+lij,Ligurian,524298,0.5,1,0
+nhe,Eastern Huasteca Nahuatl,509886,0.5,1,0
+nhw,Western Huasteca Nahuatl,509886,0.5,1,0
+gju,Gujari,504728,0.5,1,0
+szl,Silesian,503702,0.5,1,0
+scn,Sicilian,499912,0.5,1,0
+mls,Masalit,499626,0.5,1,0
+jmc,Machame,499220,0.5,1,0
+rof,Rombo,499220,0.5,1,0
+vun,Vunjo,499220,0.5,1,0
+kaj,Jju,497169,0.5,1,0
+ybb,Yemba,495458,0.5,1,0
+srx,Sirmauri,493196,0.5,1,0
+dyo,Jola-Fonyi,490035,0.5,1,0
+ky-Arab,Kyrgyz (Arabic),481454,0.5,1,0
+dav,Taita,477620,0.5,1,0
+os,Ossetic,473956,0.5,2,0
+mt,Maltese,469730,0.5,1,1
+bap,Bantawa,466836,0.5,1,0
+kjg,Khmu,461306,0.5,1,0
+krj,Kinaray-a,461280,0.5,1,0
+lb,Luxembourgish,449740,0.4,1,1
+maz,Central Mazahua,444516,0.4,1,0
+bm-Nkoo,Bambara (N’Ko),439812,0.4,1,0
+srn,Sranan Tongo,439795,0.4,1,0
+myv,Erzya,436545,0.4,1,0
+bbj,Ghomala,433525,0.4,1,0
+nnh,Ngiemboon,433525,0.4,1,0
+kdt,Kuy,430745,0.4,3,0
+rue,Rusyn,427942,0.4,1,0
+kum,Kumyk,422463,0.4,1,0
+fia,Nobiin,418879,0.4,1,0
+dz,Dzongkha,418555,0.4,2,1
+zmi,Negeri Sembilan Malay,414778,0.4,1,0
+saz,Sourashtra,408648,0.4,1,0
+ug-Cyrl,Uyghur (Cyrillic),406185,0.4,2,0
+tdg,Western Tamang,404591,0.4,1,0
+kvx,Parkari Koli,403782,0.4,1,0
+bkm,Kom,402559,0.4,1,0
+pko,Pökoot,401900,0.4,1,0
+kqn,Kaonde,395183,0.4,1,0
+lun,Lunda,395183,0.4,1,0
+sah,Yakut,394299,0.4,1,0
+kvr,Kerinci,394187,0.4,1,0
+mev,Mano,391482,0.4,1,0
+hif,Fiji Hindi,390161,0.4,1,1
+pnt,Pontic,387061,0.4,1,0
+bgx,Balkan Gagauz Turkish,386950,0.4,1,0
+dv,Divehi,385308,0.4,2,1
+dar,Dargwa,380217,0.4,1,0
+lif,Limbu,378983,0.4,2,0
+khw,Khowar,378546,0.4,1,0
+khq,Koyra Chiini,373840,0.4,1,0
+thr,Rana Tharu,373469,0.4,1,0
+bas,Basaa,371593,0.4,1,0
+bax,Bamun,371593,0.4,1,0
+fj,Fijian,371128,0.4,1,1
+lbw,Tolaki,366031,0.4,1,0
+is,Icelandic,364036,0.4,1,1
+mvy,Indus Kohistani,353310,0.4,1,0
+inh,Ingush,352053,0.4,1,0
+nzi,Nzima,345891,0.3,1,0
+mgp,Magar,342346,0.3,1,0
+byv,Medumba,340627,0.3,1,0
+nxq,Naxi,339850,0.3,1,0
+gay,Gayo,337874,0.3,1,0
+zdj,Ngazidja Comorian,333052,0.3,1,1
+bto,Rinconada Bikol,331176,0.3,1,0
+bfq,Badaga,324100,0.3,1,0
+njo,Ao Naga,324100,0.3,1,0
+bua,Buriat,323888,0.3,1,0
+lue,Luvale,311987,0.3,1,0
+thq,Kochila Tharu,311224,0.3,1,0
+rob,Tae',309718,0.3,1,0
+mua,Mundang,309661,0.3,1,0
+naq,Nama,308403,0.3,1,0
+wni,Ndzwani Comorian,306048,0.3,1,1
+wsg,Adilabad Gondi,295917,0.3,1,0
+lez,Lezghian,295724,0.3,1,0
+mdf,Moksha,295724,0.3,1,0
+bi,Bislama,286206,0.3,1,1
+sav,Saafi-Saafi,282713,0.3,1,0
+krc,Karachay-Balkar,281642,0.3,1,0
+arn,Mapuche,279971,0.3,1,0
+gjk,Kachi Koli,277600,0.3,1,0
+kxp,Wadiyara Koli,277600,0.3,1,0
+cja,Western Cham,273019,0.3,1,0
+khb,Lü,269048,0.3,1,0
+tdd,Tai Nüa,269048,0.3,1,0
+saq,Samburu,267933,0.3,1,0
+chm,Mari,267560,0.3,1,0
+tyv,Tuvinian,267560,0.3,1,0
+udm,Udmurt,267560,0.3,1,0
+mdr,Mandar,259037,0.3,1,0
+sxn,Sangir,259037,0.3,1,0
+zag,Zaghawa,257383,0.3,1,0
+hz,Herero,255133,0.3,1,0
+sm,Samoan,252638,0.3,3,2
+ksh,Colognian,252357,0.3,1,0
+zea,Zeelandic,248814,0.2,1,0
+nch,Central Huasteca Nahuatl,248406,0.2,1,0
+dtm,Tomo Kan Dogon,241897,0.2,1,0
+kss,Southern Kisi,233802,0.2,1,0
+ext,Extremaduran,231674,0.2,1,0
+syr,Syriac,230464,0.2,2,0
+maf,Mafa,229149,0.2,1,0
+ssy,Saho,228383,0.2,1,0
+puu,Punu,220960,0.2,1,0
+kcg,Tyap,220175,0.2,1,0
+kao,Xaasongaxango,219906,0.2,1,0
+kjb,Q'anjob'al,219062,0.2,1,0
+poh,Poqomchi',219062,0.2,1,0
+pap,Papiamento,216652,0.2,3,2
+tog,Nyasa Tonga,213280,0.2,1,0
+ho,Hiri Motu,210970,0.2,1,1
+bzj,Belize Kriol English,207895,0.2,1,0
+vai,Vai,206616,0.2,1,0
+acr,Achi,200807,0.2,1,0
+crh,Crimean Tatar,199706,0.2,1,0
+dtp,Central Dusun,193563,0.2,1,0
+ku-Cyrl,Kurdish (Cyrillic),190389,0.2,4,0
+bmq,Bomu,189119,0.2,1,0
+bze,Jenaama Bozo,186920,0.2,1,0
+ria,Riang [India],183187,0.2,1,0
+bfd,Bafut,176507,0.2,1,0
+nv,Navajo,170982,0.2,1,0
+swb,Comorian,170720,0.2,1,0
+mzb,Tumzabt,169281,0.2,1,0
+bss,Akoose,167217,0.2,1,0
+kkj,Kako,167217,0.2,1,0
+co,Corsican,164099,0.2,1,0
+ixl,Ixil,162471,0.2,1,0
+xsr,Sherpa,161836,0.2,1,0
+ltg,Latgalian,160311,0.2,1,0
+kiu,Kirmanjki,159827,0.2,1,0
+bza,Bandi,157680,0.2,1,0
+sly,Selayar,152043,0.2,1,0
+dua,Duala,148637,0.1,1,0
+rwk,Rwa,148417,0.1,1,0
+mgo,Metaʼ,145541,0.1,1,0
+mfv,Mandjak,145126,0.1,1,0
+mi,Māori,144514,0.1,1,1
+bvb,Bube,141871,0.1,1,0
+rjs,Rajbanshi,136939,0.1,1,0
+sbp,Sangu,134924,0.1,1,0
+guc,Wayuu,133889,0.1,1,0
+taj,Eastern Tamang,133826,0.1,1,0
+trw,Torwali,133753,0.1,1,0
+pdc,Pennsylvania German,133366,0.1,1,0
+tsj,Tshangla,132682,0.1,1,0
+lad,Ladino,122234,0.1,1,0
+gag,Gagauz,118784,0.1,1,0
+ife,Ifè,115934,0.1,1,0
+bjt,Balanta-Ganja,114970,0.1,1,0
+kv,Komi,114065,0.1,1,0
+xal,Kalmyk,112657,0.1,1,0
+ab,Abkhazian,111859,0.1,2,0
+tzj,Tz'utujil,111357,0.1,1,0
+knj,Western Kanjobal,105880,0.1,1,0
+jgo,Ngomba,105285,0.1,1,0
+sdc,Sassarese Sardinian,103640,0.1,1,0
+to,Tongan,99645,0.1,1,1
+ksf,Bafia,99092,0.1,1,0
+crs,Seselwa Creole French,96223,0.1,1,0
+bpy,Bishnupriya,95821,0.1,1,0
+knf,Mankanya,95021,0.1,2,0
+cjm,Eastern Cham,94126,0.1,1,0
+ty,Tahitian,94097,0.1,1,1
+lbe,Lak,91534,0.1,1,0
+gvr,Gurung,90255,0.1,1,0
+lcp,Western Lawa,89122,0.1,2,0
+lep,Lepcha,86649,0.1,3,0
+btv,Bateri,84586,0.1,2,0
+byn,Blin,82471,0.1,1,0
+cac,Chuj,78497,0.1,1,0
+ken,Kenyang,77415,0.1,1,0
+gd,Scottish Gaelic,75305,0.1,1,0
+tkt,Kathoriya Tharu,74694,0.1,1,0
+fo,Faroese,72984,0.1,2,1
+gil,Gilbertese,69927,0.1,1,1
+kfo,Koro,68958,0.1,1,0
+mrh,Mara,68620,0.1,2,0
+vro,Võro,68046,0.1,1,0
+mwv,Mentawai,67575,0.1,1,0
+alt,Southern Altai,66186,0.1,1,0
+frp,Arpitan,64272,0.1,1,0
+mh,Marshallese,59868,0.1,1,1
+fit,Tornedalen Finnish,58244,0.1,1,0
+bra,Braj,57774,0.1,1,0
+cab,Garifuna,57616,0.1,3,0
+blo,Anii,57468,0.1,2,0
+jac,Popti',56591,0.1,1,0
+pnt-Cyrl,Pontic (Cyrillic),56328,0.1,1,0
+kl,Kalaallisut,55679,0.1,2,1
+cdo,Min Dong Chinese,54256,0.1,1,0
+se,Northern Sami,52950,0.1,3,0
+kgp,Kaingang,52812,0.1,1,0
+gcr,Guianese Creole French,51872,0.1,1,0
+csb,Kashubian,50370,0.1,1,0
+cch,Atsam,49717,0,1,0
+agu,Aguacateco,47464,0,1,0
+ch,Chamorro,46498,0,2,1
+snf,Noon,45234,0,1,0
+buc,Bushi,44620,0,1,0
+rm,Romansh,44303,0,1,0
+koi,Komi-Permyak,43655,0,1,0
+agq,Aghem,43353,0,1,0
+iu,Inuktitut,42674,0,1,0
+iu-Latn,Inuktitut (Latin),42674,0,1,0
+pdt,Plautdietsch,42674,0,1,0
+kxv,Kuvi,40865,0,1,0
+suz,Sunwar,40459,0,1,0
+tdh,Thulung,37347,0,1,0
+fur,Friulian,36579,0,1,0
+egl,Emilian,30482,0,1,0
+haw,Hawaiian,30435,0,1,0
+mro,Mru,30365,0,1,0
+chk,Chuukese,29881,0,1,0
+abq,Abaza,29572,0,1,0
+lld,Ladin,29263,0,1,0
+frc,Cajun French,28725,0,1,0
+oj,Ojibwa,27932,0,1,0
+yrl,Nheengatu,26980,0,3,0
+chr,Cherokee,26331,0,1,0
+rmo,Sinte Romani,25696,0,1,0
+an,Aragonese,24586,0,1,0
+cpx,Pu-Xian Chinese,24114,0,1,0
+caa,Chortí,23732,0,1,0
+ttt,Muslim Tat,23430,0,1,0
+pon,Pohnpeian,22909,0,1,0
+dak,Dakota,21689,0,2,0
+esu,Central Yupik,21544,0,1,0
+xdq,Kaitag,21123,0,1,0
+lzz,Laz,21030,0,1,0
+amo,Amo,20597,0,1,0
+mop,Mopán Maya,19918,0,2,0
+hnn,Hanunoo,18924,0,1,0
+gub,Guajajára,18484,0,1,0
+bsc,Bassari,18282,0,1,0
+mnp,Min Bei Chinese,18085,0,1,0
+cag,Nivaclé,17302,0,1,0
+tkr,Tsakhur,17040,0,1,0
+sa,Sanskrit,16910,0,1,0
+poc,Poqomam,16430,0,1,0
+ojs,Oji-Cree,16294,0,1,0
+pau,Palauan,16179,0,1,1
+mrj,Western Mari,15490,0,1,0
+krl,Karelian,14082,0,1,0
+hsb,Upper Sorbian,13459,0,1,0
+crk,Plains Cree,12802,0,1,0
+kht,Khamti,12712,0,2,0
+abq-Latn,Abaza (Latin),12618,0,1,0
+chp,Chipewyan,12414,0,1,0
+grr,Taznatit,12226,0,1,0
+gun,Mbyá Guaraní,12036,0,1,0
+sli,Lower Silesian,12011,0,1,0
+moe,Innu-aimun,11638,0,1,0
+cho,Choctaw,11285,0,1,0
+wae,Walser,11036,0,2,0
+rug,Roviana,10175,0,1,0
+frr,Northern Frisian,10094,0,1,0
+tbw,Tagbanwa,10054,0,1,0
+tvl,Tuvalu,9973,0,1,1
+xav,Xavánte,9902,0,1,0
+quv,Sacapulteco,9858,0,1,0
+stu,Samtao,9780,0,1,0
+enl,Enlhet,9779,0,1,0
+pta,Pai Tavytera,9779,0,1,0
+rmu,Tavringer Romani,9531,0,1,0
+wls,Wallisian,9419,0,1,0
+mic,Mi'kmaw,9311,0,1,0
+nmg,Kwasio,8980,0,1,0
+usp,Uspanteco,8215,0,1,0
+lkt,Lakota,8207,0,1,0
+bku,Buhid,8043,0,1,0
+gbz,Zoroastrian Dari,8043,0,1,0
+kos,Kosraean,7968,0,1,0
+twq,Tasawaq,7903,0,1,0
+ik,Inupiaq,7865,0,1,0
+mey-Latn,Hassaniyya (Latin),7162,0,1,0
+lwl,Eastern Lawa,6992,0,1,0
+atj,Atikamekw,6983,0,1,0
+dsb,Lower Sorbian,6982,0,1,0
+na,Nauru,6924,0,1,1
+bla,Siksiká,6595,0,1,0
+yap,Yapese,6574,0,1,0
+qum,Sipacapense,6572,0,1,0
+enx,Enxet,5642,0,1,0
+unr-Deva,Mundari (Devanagari),5602,0,1,0
+pnt-Latn,Pontic (Latin),5131,0,1,0
+cr,Cree,5043,0,1,0
+crl,Northern East Cree,5043,0,1,0
+rmf,Kalo Finnish Romani,5008,0,1,0
+ttc,Tektiteko,4929,0,1,0
+xin,Xinca,4929,0,1,0
+fud,East Futuna,4789,0,1,0
+trv,Taroko,4719,0,1,0
+csw,Swampy Cree,4655,0,1,0
+saf,Safaliba,4151,0,1,0
+mus,Muscogee,4104,0,1,0
+ccr,Cacaopera,3712,0,1,0
+ojw,Western Ojibwa,3647,0,1,0
+tnr,Ménik,3393,0,1,0
+ckz,Cakchiquel-Quiché Mixed Language,3286,0,1,0
+vic,Virgin Islands Creole English,3096,0,1,0
+tru,Turoyo,3028,0,1,0
+uli,Ulithian,2988,0,1,0
+ppl,Pipil,2718,0,1,0
+ayo,Ayoreo,2708,0,1,0
+wbp,Warlpiri,2489,0,1,0
+rtm,Rotuman,2474,0,1,0
+den,Slave,2328,0,1,0
+yav,Yangben,2291,0,1,0
+ceg,Chamacoco,2257,0,1,0
+vep,Veps,2253,0,1,0
+dgr,Dogrib,2134,0,1,0
+mca,Maca,2031,0,1,0
+tmf,Toba-Maskoy,2031,0,1,0
+frs,Eastern Frisian,2019,0,1,0
+kw,Cornish,1985,0,1,0
+crg,Michif,1901,0,1,0
+spn,Sanapaná,1881,0,1,0
+guq,Aché,1805,0,1,0
+gv,Manx,1661,0,1,1
+itz,Itzá,1661,0,1,0
+moh,Mohawk,1591,0,1,0
+smj,Lule Sami,1483,0,1,0
+cu,Church Slavic,1408,0,1,0
+mhn,Mòcheno,1402,0,1,0
+hur,Halkomelem,1397,0,1,0
+len,Lenca,1326,0,1,0
+aqt,Angaité,1279,0,1,0
+nhd,Chiripá,1204,0,1,0
+ky-Latn,Kyrgyz (Latin),1178,0,1,0
+tkl,Tokelauan,1136,0,1,1
+niu,Niuean,1120,0,1,1
+nsk,Naskapi,1047,0,1,0
+oka,Okanagan,1040,0,2,0
+stq,Saterland Frisian,1009,0,1,0
+sei,Seri,915,0,1,0
+clc,Chilcotin,853,0,1,0
+la,Latin,820,0,1,0
+kwk,Kwakʼwala,815,0,1,0
+pqm,Maliseet-Passamaquoddy,815,0,1,0
+smn,Inari Sami,619,0,1,0
+sms,Skolt Sami,619,0,1,0
+lil,Lillooet,582,0,1,0
+gwi,Gwichʼin,310,0,1,0
+und,Unknown language,302,0,3,0
+eo,Esperanto,298,0,1,0
+sma,Southern Sami,297,0,1,0
+tsd,Tsakonian,199,0,1,0
+ia,Interlingua,137,0,2,0
+pi,Pali,137,0,1,0
+aro,Araona,111,0,1,0
+lzz-Geor,Laz (Georgian),98,0,1,0
+prg,Prussian,39,0,1,0
+gva,Guana [Paraguay],23,0,1,0
+ecy,Eteocypriot,1,0,1,0
+ie,Interlingue,1,0,1,0
+ann,Obolo,0,0,1,0
+ban-Bali,Balinese (Balinese),0,0,1,0
+cad,Caddo,0,0,1,0
+cic,Chickasaw,0,0,1,0
+en-Shaw,English (Shavian),0,0,1,0
+ff-Adlm,Fula (Adlam),0,0,12,0
+gez,Geez,0,0,1,0
+gmy,Mycenaean Greek,0,0,1,0
+grc,Ancient Greek,0,0,1,0
+io,Ido,0,0,1,0
+izh,Ingrian,0,0,1,0
+jbo,Lojban,0,0,1,0
+jut,Jutish,0,0,1,0
+kaw,Kawi,0,0,1,0
+lzh,Literary Chinese,0,0,1,0
+osa,Osage,0,0,1,0
+pfl,Palatine German,0,0,1,0
+pi-Deva,Pali (Devanagari),0,0,1,0
+pi-Mymr,Pali (Myanmar),0,0,1,0
+pi-Sinh,Pali (Sinhala),0,0,1,0
+pi-Thai,Pali (Thai),0,0,1,0
+rgn,Romagnol,0,0,1,0
+sgs,Samogitian,0,0,1,0
+stu-Tale,Samtao (Tai Le),0,0,1,0
+vai-Latn,Vai (Latin),0,0,1,0
+vot,Votic,0,0,1,0

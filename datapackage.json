@@ -1,0 +1,137 @@
+{
+  "name": "unicode-cldr",
+  "title": "Unicode CLDR: Languages by Territory and Likely Subtags",
+  "description": "Which languages are spoken where, with estimated speakers and official status for 257 countries and territories, plus the likely-subtags table software uses to fill out a bare locale code (en becomes en-Latn-US), from the Unicode Common Locale Data Repository (CLDR) release 49. By CLDR's estimates English is spoken by about 1.7 billion people in 153 territories, and India has four times as many English speakers as the UK.",
+  "status": "enriched",
+  "version": "49.0.0",
+  "keywords": [
+    "Unicode CLDR",
+    "Common Locale Data Repository",
+    "languages spoken by country",
+    "number of speakers by language",
+    "most spoken languages in the world",
+    "official languages by country",
+    "likely subtags",
+    "BCP 47 locale codes",
+    "default script and region for a language",
+    "locale data"
+  ],
+  "licenses": [
+    {
+      "name": "Unicode-3.0",
+      "title": "Unicode License V3 (keep the copyright and permission notice with copies; see README)",
+      "path": "https://www.unicode.org/license.txt"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Unicode CLDR 49 JSON (cldr-json 49.0.0): supplemental/likelySubtags.json and territoryInfo.json; English locale display names",
+      "path": "https://github.com/unicode-org/cldr-json/tree/49.0.0/cldr-json"
+    },
+    {
+      "title": "Unicode CLDR 49 supplementalData.xml (tag release-49)",
+      "path": "https://raw.githubusercontent.com/unicode-org/cldr/96e54b273d2da4ec6fbad350ba19ff23fa24a588/common/supplemental/supplementalData.xml"
+    },
+    {
+      "title": "CLDR Territory-Language Information (definitions)",
+      "path": "https://www.unicode.org/cldr/charts/latest/supplemental/territory_language_information.html"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-12"
+  },
+  "resources": [
+    {
+      "name": "territory-languages",
+      "path": "data/territory-languages.csv",
+      "title": "Languages in each country or territory, with estimated speakers",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {"name": "territory_code", "type": "string", "description": "Territory code as CLDR uses it (ISO 3166-1 alpha-2, plus a few CLDR codes such as XK for Kosovo and AC for Ascension Island)."},
+          {"name": "territory_name", "type": "string", "description": "Territory name in English, from CLDR."},
+          {"name": "language", "type": "string", "description": "Language code in BCP 47 form, with a script where CLDR lists a script variant separately (zh-Hant, pa-Arab)."},
+          {"name": "language_name", "type": "string", "description": "Language name in English, from CLDR."},
+          {"name": "population_percent", "type": "number", "description": "CLDR's estimate of the share of the territory's population that can use the language: first or later language, literate and functional. Shares can add up to more or less than 100."},
+          {"name": "speakers_estimate", "type": "integer", "description": "population x population_percent / 100, rounded: the number of people that share implies. Computed here."},
+          {"name": "official_status", "type": "string", "description": "official, de_facto_official (used as one but not in law), official_regional (official in part of the territory), or blank (no official status recorded).", "constraints": {"enum": ["official", "de_facto_official", "official_regional", ""]}},
+          {"name": "literacy_percent", "type": "number", "description": "Literacy in this language, where CLDR gives one; otherwise blank (CLDR then uses the territory's literacy)."},
+          {"name": "writing_percent", "type": "number", "description": "CLDR's estimate of use of the written form, where given (low for mainly spoken languages such as Swiss German)."}
+        ],
+        "primaryKey": ["territory_code", "language"]
+      }
+    },
+    {
+      "name": "language-totals",
+      "path": "data/language-totals.csv",
+      "title": "Estimated speakers of each language, summed over territories",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {"name": "language", "type": "string", "description": "Language code as in territory-languages; script variants stay separate (zh and zh-Hant)."},
+          {"name": "language_name", "type": "string", "description": "Language name in English."},
+          {"name": "speakers_estimate", "type": "integer", "description": "Sum of speakers_estimate over the territories CLDR lists for the language."},
+          {"name": "speakers_millions", "type": "number", "description": "The same, in millions, one decimal."},
+          {"name": "territories", "type": "integer", "description": "Territories where CLDR lists the language."},
+          {"name": "territories_official", "type": "integer", "description": "Of those, territories where it is official or de facto official nationally."}
+        ],
+        "primaryKey": ["language"]
+      }
+    },
+    {
+      "name": "territories",
+      "path": "data/territories.csv",
+      "title": "Population, GDP and literacy figures CLDR uses for each territory",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {"name": "territory_code", "type": "string", "description": "Territory code as CLDR uses it."},
+          {"name": "territory_name", "type": "string", "description": "Territory name in English, from CLDR."},
+          {"name": "population", "type": "integer", "description": "Population CLDR uses (recent estimate, mixed sources and years)."},
+          {"name": "gdp_ppp_usd", "type": "number", "description": "GDP at purchasing power parity in US dollars, as CLDR records it (mixed sources and years)."},
+          {"name": "literacy_percent", "type": "number", "description": "Literacy rate CLDR uses for the territory."}
+        ],
+        "primaryKey": ["territory_code"]
+      }
+    },
+    {
+      "name": "likely-subtags",
+      "path": "data/likely-subtags.csv",
+      "title": "Likely subtags: the most likely full locale for a partial one",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {"name": "locale", "type": "string", "description": "Partial locale as CLDR keys it (BCP 47 with hyphens; und means an unknown language, as in und-IN)."},
+          {"name": "likely_locale", "type": "string", "description": "Most likely full form, language-Script-REGION."},
+          {"name": "language", "type": "string", "description": "Language subtag of likely_locale."},
+          {"name": "script", "type": "string", "description": "ISO 15924 script subtag of likely_locale (Latn, Cyrl, Hans...)."},
+          {"name": "region", "type": "string", "description": "Region subtag of likely_locale (ISO 3166-1 alpha-2 or UN M49 number)."}
+        ],
+        "primaryKey": ["locale"]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "most-spoken-languages",
+      "title": "English is the most widely spoken language, with about 1.7 billion speakers",
+      "description": "Estimated speakers in millions, first and later languages, summed over the territories CLDR lists, for the 14 languages with at least 140 million. Chinese counts Simplified-script use only (another 40 million are listed under Traditional).",
+      "resourceName": "language-totals",
+      "specType": "plot",
+      "spec": {
+        "height": 420,
+        "marginLeft": 130,
+        "x": {"grid": true, "label": "Estimated speakers (millions)"},
+        "y": {"label": null},
+        "marks": [
+          {"type": "barX", "x": "speakers_millions", "y": "language_name", "fill": "#111827", "sort": "speakers_millions", "filter": [{"field": "speakers_millions", "gte": 140}]}
+        ]
+      }
+    }
+  ]
+}
