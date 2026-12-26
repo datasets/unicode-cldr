@@ -1,7 +1,7 @@
 {
   "name": "unicode-cldr",
   "title": "Unicode CLDR: Languages by Territory and Likely Subtags",
-  "description": "Which languages are spoken where, with estimated speakers and official status for 257 countries and territories, plus the likely-subtags table software uses to fill out a bare locale code (en becomes en-Latn-US), from the Unicode Common Locale Data Repository (CLDR) release 49. By CLDR's estimates English is spoken by about 1.7 billion people in 153 territories, and India has four times as many English speakers as the UK.",
+  "description": "English is spoken by about 1.7 billion people in 153 territories, and India has four times as many English speakers as the UK, by the estimates of the Unicode Common Locale Data Repository (CLDR), release 49. Which languages are spoken where, with estimated speakers and official status for 257 countries and territories, plus the likely-subtags table software uses to fill out a bare locale code (en becomes en-Latn-US).",
   "status": "enriched",
   "version": "49.0.0",
   "keywords": [
